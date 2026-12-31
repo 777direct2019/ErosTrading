@@ -1,0 +1,6 @@
+{
+  "name": "СпредДеск",
+  "description": "Настраиваемый терминал в реальном времени для стаканов криптовалютных бирж и мониторинга межбиржевых спредов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
